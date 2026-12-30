@@ -169,7 +169,6 @@ This repository is a **skill bundle** — it configures your AI agent (Claude Co
 |-------|-------------|
 | `cloudflare` | Workers, Pages, D1, R2, KV, AI, Agents SDK |
 | `docker-expert` | Multi-stage builds, orchestration, security hardening |
-| `migrate-to-vinext` | Migrate Next.js projects to vinext (Vite-based) |
 
 ### Quality & Testing
 | Skill | Description |
@@ -189,6 +188,7 @@ This repository is a **skill bundle** — it configures your AI agent (Claude Co
 |-------|-------------|
 | `3d-web-experience` | Three.js, React Three Fiber, Spline, WebGL |
 | `threejs-webgl` | Interactive 3D scenes, materials, lighting |
+| `world-taste` | Art direction, real reference photos, and real-browser visual checks for 3D worlds (three.js/R3F/WebGPU) that read as real places |
 
 ### Video & Motion
 
@@ -341,6 +341,7 @@ During the shift to a skill-first architecture, several top-level directories we
 | `nodejs-best-practices` | Conceptual decision-making guidance that overlapped heavily with `nodejs-backend-patterns` and `javascript-pro`; removed in the same change that added `antislop-suite`. Top-level count stays at **100**. |
 | `canvas-design`, `algorithmic-art` | Deprecated generative-art skills removed (87 files, including the bundled OFL font payload). Programmatic hand-drawn image/video generation is now covered by `rossark-motion-skill` (which replaced `roughjs-character-video`). Net top-level count: **99** (−2, +1). |
 | `roughjs-character-video` | rough.js hand-drawn animation skill (IK skeleton rig, walk/run cycles, story scenes), removed in the same change that added `rossark-motion-skill` — a broader motion method (characters, creatures, objects, whole scenes) with a motion engine and React Native/SwiftUI templates. Top-level count stays at **100**. |
+| `migrate-to-vinext` | Next.js → vinext migration skill, removed in the same change that added `world-taste` (3D world art direction and visual-check skill). Top-level count stays at **100**. |
 
 ### Hyperframes suite → `skills/hyperframes/` (consolidated)
 

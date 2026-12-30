@@ -1,0 +1,19 @@
+<!-- Loading screen markup and styles for loader.js. Paste into index.html: the <style> in <head>, the <div>
+     as the first thing in <body>, so it paints before any script runs. Change the title and the colours. -->
+<style>
+  #wt-loader { position: fixed; inset: 0; z-index: 10; display: grid; place-content: center; gap: 22px; text-align: center;
+               background: radial-gradient(120% 90% at 50% 60%, #1d1710, #0b0907 70%); color: #f2e6cf;
+               font: 400 13px/1.6 "Segoe UI", system-ui, sans-serif; letter-spacing: 0.08em; transition: opacity 1.1s ease; }
+  #wt-loader.gone { opacity: 0; pointer-events: none; }
+  #wt-loader .wt-title { font: 400 clamp(28px, 4vw, 46px)/1.1 "Palatino Linotype", Palatino, Georgia, serif; letter-spacing: 0.02em; }
+  #wt-loader .wt-line { width: min(420px, 60vw); height: 1px; margin: 0 auto; background: rgba(242, 230, 207, 0.16); overflow: hidden; }
+  #wt-loader .wt-line i { display: block; height: 100%; background: linear-gradient(90deg, #9c7a3c, #e8c77e); transform-origin: 0 50%; transform: scaleX(0); }
+  #wt-loader .wt-stage { min-height: 1.6em; opacity: 0.78; text-transform: uppercase; font-size: 11px; letter-spacing: 0.22em; }
+  canvas { display: block; width: 100vw; height: 100vh; opacity: 0; transition: opacity 0.9s ease; }
+  canvas.shown { opacity: 1; }
+</style>
+<div id="wt-loader" role="progressbar" aria-label="Loading" aria-valuemin="0" aria-valuemax="100">
+  <div class="wt-title">Your world</div>
+  <div class="wt-line"><i></i></div>
+  <div class="wt-stage"></div>
+</div>
